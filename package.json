@@ -1,0 +1,45 @@
+{
+  "name": "qa-smart-validator",
+  "version": "1.0.1",
+  "description": "Reusable validation library for QA automation testing",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "example.js"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.js\"",
+    "lint": "eslint src",
+    "format": "prettier --write \"src/**/*.js\" \"test/**/*.js\" example.js",
+    "format:check": "prettier --check \"src/**/*.js\" \"test/**/*.js\" example.js",
+    "prepublishOnly": "npm run lint && npm run test"
+  },
+  "keywords": [
+    "qa",
+    "automation",
+    "validation",
+    "testing"
+  ],
+  "license": "MIT",
+  "author": "Sarath Sasidharan <sarathsasidharan13031997@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sharath-sasidharan/-qa-smart-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sharath-sasidharan/-qa-smart-validator/issues"
+  },
+  "homepage": "https://github.com/sharath-sasidharan/-qa-smart-validator#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "prettier": "^3.3.3"
+  }
+}
